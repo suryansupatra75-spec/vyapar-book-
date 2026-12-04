@@ -1,0 +1,38 @@
+{
+  "name": "shop-bill-book",
+  "version": "1.0.0",
+  "description": "Mobile-friendly shop billing, items catalog, and payment tracker for wholesale/supply businesses",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.js",
+    "build": "vite build",
+    "cap:sync": "npx cap sync android",
+    "start": "node server/index.js",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "billing",
+    "khata",
+    "wholesale",
+    "shops",
+    "invoices"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "express": "^5.3.0",
+    "lucide-react": "^1.87.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

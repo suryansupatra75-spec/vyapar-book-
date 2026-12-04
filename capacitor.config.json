@@ -1,0 +1,8 @@
+{
+  "appId": "com.vyaparbook.app",
+  "appName": "VyaparBook",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

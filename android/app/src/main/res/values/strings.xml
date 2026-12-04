@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VyaparBook</string>
+    <string name="title_activity_main">VyaparBook</string>
+    <string name="package_name">com.vyaparbook.app</string>
+    <string name="custom_url_scheme">com.vyaparbook.app</string>
+</resources>

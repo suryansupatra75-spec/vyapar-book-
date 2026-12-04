@@ -1,0 +1,19 @@
+{
+  "name": "VyaparBook — Shop Billing & Payments",
+  "short_name": "VyaparBook",
+  "description": "Offline-ready shop billing, item rates, and pending payment tracker",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
